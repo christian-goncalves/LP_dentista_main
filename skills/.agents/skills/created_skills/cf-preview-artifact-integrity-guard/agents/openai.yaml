@@ -1,0 +1,5 @@
+﻿version: 1
+interface:
+  display_name: CF Preview Artifact Integrity Guard
+  short_description: Diagnostica 500 em preview por inconsistencia de artefato OpenNext e recomenda correcao minima segura.
+  default_prompt: Investigue preview com tail runtime + requests, correlacione endpoint/status/stack, valide integridade de chunks/manifest OpenNext e proponha correcao minima com gate pre-deploy sem alterar MEETINGS_STORAGE_BACKEND.
