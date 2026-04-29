@@ -1,5 +1,0 @@
-﻿version: 1
-interface:
-  display_name: Skill Template
-  short_description: Base padrao para criar novas skills.
-  default_prompt: Crie uma skill nova a partir do template, mantendo escopo claro e instrucoes acionaveis.

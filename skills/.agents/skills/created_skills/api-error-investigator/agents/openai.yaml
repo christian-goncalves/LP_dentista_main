@@ -1,5 +1,0 @@
-version: 1
-interface:
-  display_name: API Error Investigator
-  short_description: Investiga erros de API com causa raiz e plano de correcao priorizado.
-  default_prompt: Investigue este erro de API usando endpoint, status code, trace-id e ambiente; correlacione logs, identifique causa raiz e proponha correcao priorizada.
