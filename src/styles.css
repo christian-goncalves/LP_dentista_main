@@ -278,6 +278,13 @@ a {
     0 20px 52px rgba(83, 212, 124, 0.28);
 }
 
+.whatsapp-button-icon {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  flex: 0 0 auto;
+}
+
 .hero-support {
   display: inline-flex;
   align-items: center;
